@@ -52,8 +52,8 @@ Freelance Projects | Remote Opportunities | Full-Stack Development | Collaborati
 ### 📫 Let's Connect
 
 - **GitHub:** [Sanjay Singh](https://github.com/sanjaysingh-fullstack-dev)
-- **LinkedIn:** [Add your LinkedIn profile URL](https://www.linkedin.com/in/sanjay-singh-23b9a3284/)
-- **Email:** singh.sanjay920@gmail.com
+- **LinkedIn:** [https://www.linkedin.com/in/sanjay-singh-23b9a3284/]
+- **Email:** [singh.sanjay920@gmail.com]
 
 ---
 
